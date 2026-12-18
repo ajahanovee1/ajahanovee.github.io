@@ -77,3 +77,9 @@ footer{background:#080f1b!important;color:#cbd5e1!important}footer strong{color:
 .expertise-note{margin-top:26px;padding:22px 26px;border-left:4px solid var(--gold);border-radius:8px;background:#fff;color:#263b54;font-size:15px;line-height:1.8;box-shadow:0 8px 24px rgba(15,32,54,.05)}
 .expertise-note strong{color:var(--navy)}
 @media(max-width:620px){#expertise .cards .card{min-height:0}.expertise-note{padding:18px}}
+
+
+/* Recruiter email address alignment inside contact copy */
+.cta .contact-email{width:auto;margin:10px 0 0;font-size:13px;line-height:1.6}
+.cta .contact-email a{color:#f4e5c7;text-decoration:none;font-weight:700}
+.cta .contact-email a:hover{text-decoration:underline}
