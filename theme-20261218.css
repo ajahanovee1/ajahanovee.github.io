@@ -66,3 +66,6 @@ footer{background:#080f1b!important;color:#cbd5e1!important}footer strong{color:
 .location-line span{color:#d6b77e;padding:0 5px}
 
 .card .location-line{color:#53657c;margin-top:0}
+
+/* Highlight the availability message in the contact section */
+.opportunity-highlight{display:inline-block;color:var(--gold);background:rgba(195,154,91,.12);border:1px solid rgba(195,154,91,.42);border-radius:8px;padding:5px 12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
