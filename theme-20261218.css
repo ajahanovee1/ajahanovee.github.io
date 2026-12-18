@@ -69,8 +69,10 @@ footer{background:#080f1b!important;color:#cbd5e1!important}footer strong{color:
 
 /* Highlight the availability message in the contact section */
 .opportunity-highlight{display:inline-block;color:var(--gold);background:rgba(195,154,91,.12);border:1px solid rgba(195,154,91,.42);border-radius:8px;padding:5px 12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.cta h2 .opportunity-highlight{white-space:nowrap}
-@media(max-width:620px){.cta h2 .opportunity-highlight{white-space:normal}}
+.cta h2{font-size:27px!important;line-height:1.25}
+.cta h2 .opportunity-highlight{font-size:inherit;white-space:nowrap}
+@media(max-width:900px){.cta h2{font-size:23px!important}}
+@media(max-width:620px){.cta h2{font-size:22px!important}.cta h2 .opportunity-highlight{white-space:normal}}
 
 /* Expanded business-value section */
 #expertise .cards .card{min-height:245px;border-top:3px solid var(--gold)!important;transition:transform .2s ease,box-shadow .2s ease}
