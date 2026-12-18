@@ -32,3 +32,21 @@ h2{color:var(--navy)!important}.section-copy,.about-copy p{color:var(--muted)!im
 .cta .btn{background:var(--gold)!important;color:var(--navy)!important}
 footer{background:#080f1b!important;color:#cbd5e1!important}footer strong{color:#fff!important}
 @media(max-width:620px){.navlinks{background:#fff!important}.hero{background:linear-gradient(155deg,var(--navy),#294765)!important}}
+
+
+/* Expanded sales positioning and richer expertise layout */
+.role{font-size:clamp(17px,2vw,21px)!important;font-weight:800!important;letter-spacing:-.35px!important;color:#f4e5c7!important;max-width:590px}
+.hero .role:after{content:"";display:block;width:74px;height:3px;background:var(--gold);margin-top:13px;border-radius:4px}
+.ticker-item strong{font-size:clamp(19px,2.2vw,27px)!important}
+.cards{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px!important}
+.card{border-radius:10px!important;padding:25px 22px!important;box-shadow:0 8px 24px #14243a08}
+.card .num{letter-spacing:1.1px;font-size:10px!important}
+.card h3{font-size:16px!important;line-height:1.45}
+.card p{font-size:12px!important;line-height:1.85}
+.skill{border-radius:999px!important;padding:9px 15px!important}
+.manifesto{border-radius:0 12px 12px 0}
+.photo{border-radius:12px;overflow:visible}
+.photo img{border-radius:7px}
+.cta{border-radius:14px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:620px){.role{font-size:16px!important;line-height:1.55}.cards{grid-template-columns:1fr!important}.card{padding:24px!important}.ticker-item strong{font-size:19px!important}}
