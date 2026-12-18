@@ -50,3 +50,12 @@ footer{background:#080f1b!important;color:#cbd5e1!important}footer strong{color:
 .cta{border-radius:14px}
 @media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:620px){.role{font-size:16px!important;line-height:1.55}.cards{grid-template-columns:1fr!important}.card{padding:24px!important}.ticker-item strong{font-size:19px!important}}
+
+
+/* Evidence-led results snapshot */
+.proof-cards .card{min-height:205px}
+.proof-cards .card h3{font-size:21px!important;letter-spacing:-.5px}
+.proof-note{margin-top:18px;color:#7b8797;font-size:11px;line-height:1.7}
+#results{background:#f7f9fc!important}
+#results .proof-cards .card{border-top:3px solid var(--gold)!important}
+@media(max-width:620px){.proof-cards .card{min-height:0}}
