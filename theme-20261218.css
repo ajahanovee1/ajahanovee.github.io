@@ -1,0 +1,34 @@
+/* Premium executive portfolio theme */
+:root{color-scheme:light;--navy:#101e32;--navy2:#1d3856;--gold:#d6b77e;--ink:#172536;--muted:#65758b;--pale:#f1f4f8;--line:#dce4ee}
+body{background:#fff!important;color:var(--ink)!important}
+header{background:rgba(255,255,255,.97)!important;border-bottom:1px solid var(--line)!important}
+.brand{color:var(--navy)!important}.brand span{color:var(--gold)!important}
+.navlinks a{color:#526174!important}.navlinks a:hover{color:#a77b3e!important}
+.navlinks .navcta{background:var(--navy)!important;color:#fff!important}
+.hero{background:linear-gradient(125deg,var(--navy) 0%,var(--navy2) 100%)!important;color:#fff!important}
+.hero:before{border-color:#ffffff24!important;box-shadow:0 0 0 55px #ffffff09,0 0 0 110px #ffffff05!important}
+.eyebrow,.kicker{color:var(--gold)!important}.eyebrow:before{background:var(--gold)!important}
+h1{color:#fff!important}h1 span{color:var(--gold)!important}
+.role{color:#e2e9f1!important}.intro{color:#d1dbe7!important}
+.btn-dark{background:var(--gold)!important;color:var(--navy)!important}
+.btn-outline{border-color:#ffffff90!important;color:#fff!important}
+.photo{background:#fff!important;border:1px solid #ffffff55!important;box-shadow:18px 18px 0 #c39a5b!important}
+.photo-tag{background:var(--gold)!important;color:var(--navy)!important}.photo-tag small{color:#263b54!important}
+.ticker{background:#0a1423!important;color:#fff!important}.ticker-item{border-color:#ffffff30!important}
+.ticker-item strong{color:var(--gold)!important}.ticker-item span{color:#d3dce8!important}
+section.content{background:#fff!important}.soft{background:var(--pale)!important}
+h2{color:var(--navy)!important}.section-copy,.about-copy p{color:var(--muted)!important}
+.manifesto{background:#edf2f8!important;border-left:3px solid #c39a5b!important}
+.manifesto blockquote{color:var(--navy)!important}.manifesto small{color:var(--muted)!important}
+.card{background:#fff!important;border-color:var(--line)!important}
+.card:hover{border-color:var(--gold)!important;box-shadow:0 16px 38px #14243a12!important}
+.card .num{color:#a77b3e!important}.card h3,.job h3{color:var(--navy)!important}
+.card p,.job ul{color:var(--muted)!important}
+.skill{border-color:var(--line)!important;background:#fff!important;color:#43546a!important}
+.timeline{border-color:#d5dfeb!important}.job:before{background:#c39a5b!important;box-shadow:0 0 0 4px var(--pale)!important}
+.date{color:#48617e!important}.company{color:#748196!important}
+.cta{background:linear-gradient(120deg,var(--navy),#294765)!important}
+.cta .kicker{color:var(--gold)!important}.cta p{color:#d8e1eb!important}
+.cta .btn{background:var(--gold)!important;color:var(--navy)!important}
+footer{background:#080f1b!important;color:#cbd5e1!important}footer strong{color:#fff!important}
+@media(max-width:620px){.navlinks{background:#fff!important}.hero{background:linear-gradient(155deg,var(--navy),#294765)!important}}
