@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ajahanovee1.github.io/ajahanovee.github.io/sitemap.xml
+Sitemap: https://ajahanovee1.github.io/sitemap.xml
