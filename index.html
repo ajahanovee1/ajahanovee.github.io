@@ -200,4 +200,15 @@ footer strong{color:#fff}
 <li>Built rapport and converted cold-call conversations into warm leads.</li>
 <li>Maintained accurate call records and follow-up information.</li>
 </ul></article>
-</div>
+</div></div></div></section>
+<section class="content soft" id="contact"><div class="wrap"><div class="cta"><div><div class="kicker">Let's connect</div><h2><span class="opportunity-highlight">Open to new opportunities.</span></h2><p>Interested in remote sales, business development and customer-facing roles where I can contribute to growth, strong client relationships and dependable execution.</p></div><a class="btn" href="https://www.linkedin.com/in/ajahanovee93/" target="_blank" rel="noopener noreferrer">View LinkedIn Profile&nbsp; ↗</a></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> <strong>A. Jahan Ovee</strong>. All rights reserved.</span><span>Sales &amp; Business Development Professional</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+</script>
+</body>
+</html>
